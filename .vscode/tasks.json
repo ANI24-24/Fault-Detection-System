@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build-javafx",
+      "type": "shell",
+      "command": "javac",
+      "args": [
+        "-cp",
+        ".;lib/json-20230227.jar",
+  "--module-path",
+  "C:/Users/aniru/Documents/java/APP PROJECT/javafx-sdk-21.0.9/lib",
+        "--add-modules",
+        "javafx.controls,javafx.fxml",
+        "FaultDetectionApp.java"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}

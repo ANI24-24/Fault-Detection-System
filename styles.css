@@ -1,0 +1,117 @@
+/* Modern UI with gradient background and clean components */
+.root {
+    -fx-background-color: linear-gradient(to bottom right, #e8f4ff, #d1e6ff);
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.input-box {
+    -fx-background-color: rgba(255, 255, 255, 0.85);
+    -fx-padding: 15;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2);
+}
+
+.button-box {
+    -fx-spacing: 15;
+    -fx-padding: 10 0 10 0;
+}
+
+/* Dark elegant buttons */
+.accent-button {
+    -fx-background-color: #1a365d;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 10 20 10 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 4, 0, 0, 1);
+    -fx-cursor: hand;
+}
+
+.accent-button:hover {
+    -fx-background-color: #234781;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 6, 0, 0, 2);
+}
+
+.accent-button:pressed {
+    -fx-background-color: #15294d;
+}
+
+/* Clean inputs with subtle borders */
+.text-field {
+    -fx-background-color: white;
+    -fx-border-color: #bed7ff;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 8 12 8 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 4, 0, 0, 1);
+}
+
+.text-field:focused {
+    -fx-border-color: #3b82f6;
+    -fx-effect: dropshadow(gaussian, rgba(59,130,246,0.1), 4, 0, 0, 1);
+}
+
+/* Modern table styling */
+.table-view {
+    -fx-background-color: rgba(255, 255, 255, 0.9);
+    -fx-border-color: #bed7ff;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 8, 0, 0, 2);
+}
+
+.table-view .column-header-background {
+    -fx-background-color: linear-gradient(#f8faff, #edf3ff);
+    -fx-background-radius: 8 8 0 0;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-padding: 10 15 10 15;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1a365d;
+}
+
+.table-view .table-row-cell {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent #edf3ff transparent transparent;
+    -fx-padding: 2 0 2 0;
+}
+
+.table-view .table-row-cell:odd {
+    -fx-background-color: rgba(237, 243, 255, 0.3);
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #e8f4ff;
+    -fx-text-fill: #1a365d;
+}
+
+/* Labels styling */
+.label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #1a365d;
+    -fx-font-weight: bold;
+}
+
+/* Tooltips styling */
+.tooltip {
+    -fx-background-color: #1a365d;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-padding: 8 12 8 12;
+    -fx-background-radius: 4;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: rgba(250,252,255,0.8);
+}
+.table-row-cell:selected {
+    -fx-background-color: #e6f0ff;
+}
+
+.label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #111827; /* dark text */
+}
