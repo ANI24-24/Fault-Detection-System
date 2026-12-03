@@ -1,117 +1,420 @@
-/* Modern UI with gradient background and clean components */
+/* ============================================================
+   AI Fault Detection System — Premium Dark-Mode Theme
+   ============================================================ */
+
+/* ── Root Container ── */
 .root {
-    -fx-background-color: linear-gradient(to bottom right, #e8f4ff, #d1e6ff);
-    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-background-color: linear-gradient(to bottom right, #0f0f1a, #1a1a2e, #16213e);
+    -fx-font-family: "Segoe UI", "Inter", "Roboto", Arial, sans-serif;
+    -fx-font-size: 13px;
 }
 
-.input-box {
-    -fx-background-color: rgba(255, 255, 255, 0.85);
-    -fx-padding: 15;
-    -fx-border-radius: 10;
-    -fx-background-radius: 10;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2);
-}
-
-.button-box {
-    -fx-spacing: 15;
-    -fx-padding: 10 0 10 0;
-}
-
-/* Dark elegant buttons */
-.accent-button {
-    -fx-background-color: #1a365d;
-    -fx-text-fill: white;
+/* ── Title Label ── */
+.title-label {
+    -fx-font-size: 22px;
     -fx-font-weight: bold;
-    -fx-background-radius: 8;
-    -fx-padding: 10 20 10 20;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 4, 0, 0, 1);
-    -fx-cursor: hand;
+    -fx-text-fill: white;
+    -fx-padding: 0 0 2 0;
+    -fx-effect: dropshadow(gaussian, rgba(99, 102, 241, 0.4), 12, 0, 0, 0);
 }
 
-.accent-button:hover {
-    -fx-background-color: #234781;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 6, 0, 0, 2);
+.subtitle-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #94a3b8;
+    -fx-font-weight: normal;
+    -fx-padding: 0 0 4 0;
 }
 
-.accent-button:pressed {
-    -fx-background-color: #15294d;
+/* ── Header Bar ── */
+.header-bar {
+    -fx-background-color: linear-gradient(to right, rgba(99, 102, 241, 0.12), rgba(14, 165, 233, 0.08));
+    -fx-background-radius: 14;
+    -fx-border-color: rgba(99, 102, 241, 0.25);
+    -fx-border-radius: 14;
+    -fx-border-width: 1;
+    -fx-padding: 18 24 18 24;
+    -fx-effect: dropshadow(gaussian, rgba(99, 102, 241, 0.15), 16, 0, 0, 4);
 }
 
-/* Clean inputs with subtle borders */
+/* ── Status Indicator (top-right badge) ── */
+.status-indicator {
+    -fx-font-size: 11px;
+    -fx-text-fill: #22d3ee;
+    -fx-font-weight: bold;
+    -fx-padding: 4 12 4 12;
+    -fx-background-color: rgba(34, 211, 238, 0.1);
+    -fx-background-radius: 20;
+    -fx-border-color: rgba(34, 211, 238, 0.3);
+    -fx-border-radius: 20;
+    -fx-border-width: 1;
+}
+
+/* ── Glassmorphism Input Card ── */
+.input-box {
+    -fx-background-color: rgba(30, 30, 50, 0.75);
+    -fx-padding: 22 28 22 28;
+    -fx-border-radius: 14;
+    -fx-background-radius: 14;
+    -fx-border-color: rgba(99, 102, 241, 0.2);
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.35), 20, 0, 0, 6);
+}
+
+.section-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e2e8f0;
+    -fx-padding: 0 0 8 0;
+}
+
+/* ── Input Field Container (row with icon + field) ── */
+.input-row {
+    -fx-spacing: 10;
+    -fx-alignment: center-left;
+}
+
+.input-icon {
+    -fx-font-size: 16px;
+    -fx-text-fill: #818cf8;
+    -fx-min-width: 24;
+    -fx-alignment: center;
+}
+
+/* ── Labels ── */
+.label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #cbd5e1;
+    -fx-font-weight: bold;
+}
+
+.field-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #94a3b8;
+    -fx-font-weight: 600;
+    -fx-padding: 0 0 3 0;
+}
+
+/* ── Text Fields ── */
 .text-field {
-    -fx-background-color: white;
-    -fx-border-color: #bed7ff;
-    -fx-border-radius: 6;
-    -fx-background-radius: 6;
-    -fx-padding: 8 12 8 12;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 4, 0, 0, 1);
+    -fx-background-color: rgba(15, 15, 30, 0.8);
+    -fx-border-color: rgba(99, 102, 241, 0.25);
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 10 14 10 14;
+    -fx-text-fill: #e2e8f0;
+    -fx-prompt-text-fill: #475569;
+    -fx-font-size: 13px;
+    -fx-effect: innershadow(gaussian, rgba(0, 0, 0, 0.15), 4, 0, 0, 1);
 }
 
 .text-field:focused {
-    -fx-border-color: #3b82f6;
-    -fx-effect: dropshadow(gaussian, rgba(59,130,246,0.1), 4, 0, 0, 1);
+    -fx-border-color: #818cf8;
+    -fx-border-width: 1.5;
+    -fx-effect: dropshadow(gaussian, rgba(129, 140, 248, 0.25), 8, 0, 0, 0),
+                innershadow(gaussian, rgba(0, 0, 0, 0.1), 4, 0, 0, 1);
 }
 
-/* Modern table styling */
+.text-field:hover {
+    -fx-border-color: rgba(129, 140, 248, 0.5);
+}
+
+/* ── Range Hint Label ── */
+.range-hint {
+    -fx-font-size: 10px;
+    -fx-text-fill: #64748b;
+    -fx-padding: 2 0 0 2;
+}
+
+/* ── Button Container ── */
+.button-box {
+    -fx-spacing: 14;
+    -fx-padding: 14 0 6 0;
+}
+
+/* ── Primary Accent Button (Predict Fault) ── */
+.accent-button {
+    -fx-background-color: linear-gradient(to right, #6366f1, #818cf8);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-background-radius: 10;
+    -fx-padding: 11 28 11 28;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(99, 102, 241, 0.4), 10, 0, 0, 3);
+}
+
+.accent-button:hover {
+    -fx-background-color: linear-gradient(to right, #7c7ff7, #a5b4fc);
+    -fx-effect: dropshadow(gaussian, rgba(99, 102, 241, 0.55), 14, 0, 0, 4);
+}
+
+.accent-button:pressed {
+    -fx-background-color: linear-gradient(to right, #4f46e5, #6366f1);
+    -fx-effect: dropshadow(gaussian, rgba(99, 102, 241, 0.25), 6, 0, 0, 2);
+}
+
+/* ── Secondary Button (View Database) ── */
+.secondary-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #818cf8;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-background-radius: 10;
+    -fx-border-color: rgba(99, 102, 241, 0.4);
+    -fx-border-radius: 10;
+    -fx-border-width: 1.5;
+    -fx-padding: 11 28 11 28;
+    -fx-cursor: hand;
+}
+
+.secondary-button:hover {
+    -fx-background-color: rgba(99, 102, 241, 0.1);
+    -fx-border-color: #818cf8;
+    -fx-text-fill: #a5b4fc;
+}
+
+.secondary-button:pressed {
+    -fx-background-color: rgba(99, 102, 241, 0.18);
+    -fx-border-color: #6366f1;
+}
+
+/* ── Clear Button ── */
+.danger-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #f87171;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-background-radius: 10;
+    -fx-border-color: rgba(248, 113, 113, 0.3);
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+    -fx-padding: 8 18 8 18;
+    -fx-cursor: hand;
+}
+
+.danger-button:hover {
+    -fx-background-color: rgba(248, 113, 113, 0.1);
+    -fx-border-color: #f87171;
+}
+
+.danger-button:pressed {
+    -fx-background-color: rgba(248, 113, 113, 0.2);
+}
+
+/* ── Table Section Header ── */
+.table-header-label {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e2e8f0;
+}
+
+.record-count-label {
+    -fx-font-size: 11px;
+    -fx-text-fill: #64748b;
+    -fx-padding: 4 10 4 10;
+    -fx-background-color: rgba(100, 116, 139, 0.1);
+    -fx-background-radius: 12;
+}
+
+/* ── Modern Table ── */
 .table-view {
-    -fx-background-color: rgba(255, 255, 255, 0.9);
-    -fx-border-color: #bed7ff;
-    -fx-border-radius: 8;
-    -fx-background-radius: 8;
-    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 8, 0, 0, 2);
+    -fx-background-color: rgba(30, 30, 50, 0.6);
+    -fx-border-color: rgba(99, 102, 241, 0.15);
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 16, 0, 0, 4);
+    -fx-padding: 2;
+}
+
+.table-view .filler {
+    -fx-background-color: transparent;
 }
 
 .table-view .column-header-background {
-    -fx-background-color: linear-gradient(#f8faff, #edf3ff);
-    -fx-background-radius: 8 8 0 0;
+    -fx-background-color: linear-gradient(to bottom, rgba(99, 102, 241, 0.12), rgba(99, 102, 241, 0.04));
+    -fx-background-radius: 12 12 0 0;
+}
+
+.table-view .column-header-background .filler {
+    -fx-background-color: transparent;
 }
 
 .table-view .column-header {
     -fx-background-color: transparent;
-    -fx-padding: 10 15 10 15;
-    -fx-font-weight: bold;
-    -fx-text-fill: #1a365d;
+    -fx-padding: 12 16 12 16;
+    -fx-border-color: transparent transparent rgba(99, 102, 241, 0.1) transparent;
 }
 
+.table-view .column-header .label {
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-text-fill: #a5b4fc;
+    -fx-alignment: center-left;
+}
+
+/* ── Table Rows ── */
 .table-view .table-row-cell {
     -fx-background-color: transparent;
-    -fx-border-color: transparent #edf3ff transparent transparent;
-    -fx-padding: 2 0 2 0;
+    -fx-border-color: transparent transparent rgba(255, 255, 255, 0.03) transparent;
+    -fx-padding: 0;
 }
 
 .table-view .table-row-cell:odd {
-    -fx-background-color: rgba(237, 243, 255, 0.3);
+    -fx-background-color: rgba(99, 102, 241, 0.03);
+}
+
+.table-view .table-row-cell:hover {
+    -fx-background-color: rgba(99, 102, 241, 0.08);
 }
 
 .table-view .table-row-cell:selected {
-    -fx-background-color: #e8f4ff;
-    -fx-text-fill: #1a365d;
+    -fx-background-color: rgba(99, 102, 241, 0.15);
 }
 
-/* Labels styling */
-.label {
+.table-view .table-row-cell:selected:hover {
+    -fx-background-color: rgba(99, 102, 241, 0.2);
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #cbd5e1;
+    -fx-padding: 10 16 10 16;
     -fx-font-size: 13px;
-    -fx-text-fill: #1a365d;
-    -fx-font-weight: bold;
+    -fx-alignment: center-left;
 }
 
-/* Tooltips styling */
+.table-view .table-row-cell:selected .table-cell {
+    -fx-text-fill: #e2e8f0;
+}
+
+/* ── Empty table placeholder ── */
+.table-view .placeholder .label {
+    -fx-text-fill: #475569;
+    -fx-font-size: 13px;
+}
+
+/* ── Scroll-bars (dark-themed) ── */
+.table-view .scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.table-view .scroll-bar .track {
+    -fx-background-color: transparent;
+}
+
+.table-view .scroll-bar .thumb {
+    -fx-background-color: rgba(99, 102, 241, 0.25);
+    -fx-background-radius: 10;
+}
+
+.table-view .scroll-bar .thumb:hover {
+    -fx-background-color: rgba(99, 102, 241, 0.4);
+}
+
+.table-view .scroll-bar .increment-button,
+.table-view .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.table-view .scroll-bar .increment-arrow,
+.table-view .scroll-bar .decrement-arrow {
+    -fx-background-color: transparent;
+    -fx-shape: "";
+    -fx-padding: 0;
+}
+
+/* ── Tooltips ── */
 .tooltip {
-    -fx-background-color: #1a365d;
-    -fx-text-fill: white;
+    -fx-background-color: rgba(30, 30, 50, 0.95);
+    -fx-text-fill: #e2e8f0;
     -fx-font-size: 12px;
-    -fx-padding: 8 12 8 12;
-    -fx-background-radius: 4;
+    -fx-padding: 8 14 8 14;
+    -fx-background-radius: 8;
+    -fx-border-color: rgba(99, 102, 241, 0.3);
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 12, 0, 0, 4);
 }
 
-.table-row-cell:odd {
-    -fx-background-color: rgba(250,252,255,0.8);
-}
-.table-row-cell:selected {
-    -fx-background-color: #e6f0ff;
+/* ── Alert Dialogs ── */
+.alert .dialog-pane {
+    -fx-background-color: #1a1a2e;
+    -fx-border-color: rgba(99, 102, 241, 0.3);
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
 }
 
-.label {
-    -fx-font-size: 13px;
-    -fx-text-fill: #111827; /* dark text */
+.alert .dialog-pane .header-panel {
+    -fx-background-color: rgba(99, 102, 241, 0.1);
+}
+
+.alert .dialog-pane .content {
+    -fx-text-fill: #cbd5e1;
+}
+
+.alert .button {
+    -fx-background-color: #6366f1;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-font-weight: bold;
+    -fx-padding: 8 20 8 20;
+}
+
+.alert .button:hover {
+    -fx-background-color: #818cf8;
+}
+
+/* ── Result Box (prediction result display) ── */
+.result-box {
+    -fx-background-color: rgba(30, 30, 50, 0.75);
+    -fx-padding: 14 20 14 20;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-border-color: rgba(34, 211, 238, 0.25);
+    -fx-border-width: 1;
+}
+
+.result-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #22d3ee;
+}
+
+/* ── Stat Cards (bottom info row) ── */
+.stat-card {
+    -fx-background-color: rgba(30, 30, 50, 0.6);
+    -fx-padding: 12 18 12 18;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-border-color: rgba(99, 102, 241, 0.12);
+    -fx-border-width: 1;
+    -fx-min-width: 120;
+    -fx-alignment: center;
+}
+
+.stat-value {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #818cf8;
+}
+
+.stat-label {
+    -fx-font-size: 11px;
+    -fx-text-fill: #64748b;
+    -fx-font-weight: normal;
+}
+
+/* ── Separator ── */
+.separator .line {
+    -fx-border-color: rgba(99, 102, 241, 0.12);
+    -fx-border-width: 0.5;
+}
+
+/* ── Scroll-pane (if used) ── */
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
 }
