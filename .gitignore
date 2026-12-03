@@ -1,0 +1,36 @@
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+!lib/*.jar
+!json-simple-1.1.1.jar
+
+# Model and database (regenerated at runtime)
+fault_model.pkl
+fault_data.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.env
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp files
+tempCodeRunnerFile.py
